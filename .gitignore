@@ -1,3 +1,5 @@
 *writing*
 Gemfile
 Gemfile.lock
+!public/Gemfile
+!public/Gemfile.lock

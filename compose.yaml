@@ -1,0 +1,35 @@
+services:
+  jekyll:
+    build:
+      context: ./public
+    command: sleep infinity
+    environment:
+      PAGES_REPO_NWO: tsubasaogawa/tsubasaogawa.me
+    init: true
+    tty: true
+    working_dir: /workspaces/tsubasaogawa.me/public
+    volumes:
+      - .:/workspaces/tsubasaogawa.me
+
+  jekyll-serve:
+    build:
+      context: ./public
+    command:
+      - bundle
+      - exec
+      - jekyll
+      - serve
+      - --host
+      - 0.0.0.0
+      - --livereload
+      - --force_polling
+    environment:
+      PAGES_REPO_NWO: tsubasaogawa/tsubasaogawa.me
+    init: true
+    ports:
+      - "4000:4000"
+      - "35729:35729"
+    tty: true
+    working_dir: /workspaces/tsubasaogawa.me/public
+    volumes:
+      - .:/workspaces/tsubasaogawa.me

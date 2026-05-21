@@ -1,0 +1,10 @@
+{
+  "name": "tsubasaogawa.me",
+  "dockerComposeFile": "../compose.yaml",
+  "service": "jekyll",
+  "workspaceFolder": "/workspaces/tsubasaogawa.me",
+  "shutdownAction": "stopCompose",
+  "overrideCommand": false,
+  "postCreateCommand": "cd public && bundle check",
+  "forwardPorts": [4000, 35729]
+}
