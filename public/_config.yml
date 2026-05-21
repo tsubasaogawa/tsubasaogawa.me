@@ -1,7 +1,8 @@
 title: tsubasaogawa.me
 description: Whiteout Engineering
 
-remote_theme: pages-themes/primer
+theme: jekyll-theme-minimal
+# remote_theme: pages-themes/primer
 
 plugins:
   - jekyll-feed
