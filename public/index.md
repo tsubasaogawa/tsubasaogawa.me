@@ -21,6 +21,8 @@ title: tsubasaogawa.me | Whiteout Engineering
 
 [![Shirera](./assets/shirera_banner.png)](/products/shirera/lp/)
 
+---
+
 ## About me
 
  ![SRE / Cloud Architect](https://img.shields.io/badge/Role-SRE_/_Cloud_Architect-orange?style=flat-square)  ![AWS Expert](https://img.shields.io/badge/AWS-Expert-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
