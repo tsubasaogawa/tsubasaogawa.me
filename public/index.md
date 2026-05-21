@@ -9,26 +9,19 @@ title: tsubasaogawa.me | Whiteout Engineering
 
 上場企業を支えてきた技術力と、個人事業主ならではのきめ細やかなサービスで、北海道の業務効率化や新たなサービス開発といった挑戦を強力に後押し。
 
-<div class="profile-container">
-<div class="profile-image-box" style="width: 200px;">
-    <img src="assets/logo.png" style="width: 100%; height: auto;" alt="Whiteout Engineering Logo">
-  </div>
-  <div style="flex: 1;">
-    <ul>
-      <li>事業内容: IT システム開発・運用およびコンサルティング、ランディングページ作成など</li>
-      <li>札幌商工会議所 会員</li>
-      <li>適格請求書発行事業者</li>
-      <li><a href="PHILOSOPHY.html">理念・指針・メッセージ</a></li>
-      <li><a href="https://forms.gle/nB8PQUMGmictsqG4A">お仕事のご相談</a></li>
-    </ul>
-  </div>
-</div>
+- 事業内容: IT システム開発・運用およびコンサルティング、ランディングページ作成など
+- 札幌商工会議所 会員
+- 適格請求書発行事業者
+- [理念・指針・メッセージ](PHILOSOPHY.html)
+- [お仕事のご相談](https://forms.gle/nB8PQUMGmictsqG4A)
 
 ### Products
 
 #### Shirera - カーボンアウェア・スケジューラ
 
 [![Shirera](./assets/shirera_banner.png)](/products/shirera/lp/)
+
+---
 
 ## About me
 

@@ -1,7 +1,10 @@
 title: tsubasaogawa.me
 description: Whiteout Engineering
+repository: tsubasaogawa/tsubasaogawa.me
+logo: /assets/image/logo.png
 
-remote_theme: pages-themes/primer
+theme: jekyll-theme-minimal
+# remote_theme: pages-themes/primer
 
 plugins:
   - jekyll-feed
