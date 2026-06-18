@@ -1,5 +1,4 @@
 ---
-permalink: /articles
 title: articles
 ---
 ## articles

@@ -63,5 +63,5 @@ title: tsubasaogawa.me | Whiteout Engineering
 - 受賞歴
 	- [HSP プログラムコンテスト 2004 秀和システム賞](https://www.onionsoft.net/hsp/contest2004/place.html) (Hyper Speed Player)
 	- [HSP プログラムコンテスト 2005 秀和システム賞](http://www.onionsoft.net/hsp/contest2005/place.html) (Drop'n FTP)
-- [雑記]({% link articles.md %})
+- [雑記]({% link articles/index.md %})
 - [Email](/assets/qr_email.png)
