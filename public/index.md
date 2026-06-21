@@ -1,10 +1,6 @@
 ---
 title: tsubasaogawa.me | Whiteout Engineering
 ---
-
-- Table of Content
-{:toc}
-
 ## 個人事業: Whiteout Engineering
 
 上場企業を支えてきた技術力と、個人事業主ならではのきめ細やかなサービスで、北海道の業務効率化や新たなサービス開発といった挑戦を強力に後押し。
@@ -12,7 +8,7 @@ title: tsubasaogawa.me | Whiteout Engineering
 - 事業内容: IT システム開発・運用およびコンサルティング、ランディングページ作成など
 - 札幌商工会議所 会員
 - 適格請求書発行事業者
-- [理念・指針・メッセージ](PHILOSOPHY.html)
+- [理念・指針・メッセージ](/PHILOSOPHY/)
 - [お仕事のご相談](https://forms.gle/nB8PQUMGmictsqG4A)
 
 ### Products
