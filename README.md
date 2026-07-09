@@ -4,7 +4,16 @@
 
 ## Local development
 
-This repository now supports local Jekyll builds through Docker Compose or a Dev Container, so you do not need Ruby installed on the host.
+This repository now supports local Jekyll builds through local bundler, Docker Compose or a Dev Container.
+
+### Local
+
+```sh
+bundle install
+
+bundle exec jekyll build
+bundle exec jekyll serve --host 0.0.0.0 --livereload --force_polling
+```
 
 ### Docker Compose
 
