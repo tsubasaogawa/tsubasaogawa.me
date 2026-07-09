@@ -4,3 +4,6 @@ gem "github-pages", group: :jekyll_plugins
 gem "webrick", "~> 1.9"
 gem "csv"
 gem "bigdecimal"
+
+# Load Ruby compatibility patches before Bundler/Jekyll bootstraps Liquid.
+load File.expand_path("_plugins/ruby_compatibility.rb", __dir__)

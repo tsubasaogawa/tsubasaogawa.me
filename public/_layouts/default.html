@@ -43,6 +43,16 @@
       {% if site.logo %}
       <img src="{{site.logo | relative_url}}" alt="Logo" />
       {% endif %}
+
+      <nav class="site-nav">
+        <ul>
+          <li><a href="{{ "/" | relative_url }}">ホーム</a></li>
+          <li><a href="{{ "/#個人事業-whiteout-engineering" | relative_url }}">個人事業</a></li>
+          <li><a href="{{ "/#about-me" | relative_url }}">About me</a></li>
+          <li><a href="{{ "/articles/" | relative_url }}">雑記</a></li>
+          <li><a href="https://forms.gle/nB8PQUMGmictsqG4A" target="_blank" rel="noopener noreferrer">お問い合わせ</a></li>
+        </ul>
+      </nav>
     </header>
     <section>
       {{ content }}
