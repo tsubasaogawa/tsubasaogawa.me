@@ -9,6 +9,7 @@ theme: jekyll-theme-minimal
 plugins:
   - jekyll-feed
   - jekyll-remote-theme
+  - jekyll-sitemap
 
 permalink: /articles/:year/:month/:day/:title/
 
