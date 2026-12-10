@@ -37,7 +37,7 @@
   <div class="wrapper">
     <header>
       {% if site.title and site.title != page.title %}
-      <h1><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></h1>
+      <h1 style="display: none"><a href="{{ "/" | absolute_url }}" >{{ site.title }}</a></h1>
       {% endif %}
 
       {% if site.logo %}
@@ -46,9 +46,6 @@
 
       <nav class="site-nav">
         <ul>
-          <li><a href="{{ "/" | relative_url }}">ホーム</a></li>
-          <li><a href="{{ "/#個人事業-whiteout-engineering" | relative_url }}">個人事業</a></li>
-          <li><a href="{{ "/#profile" | relative_url }}">プロフィール</a></li>
           <li><a href="{{ "/articles/" | relative_url }}">雑記</a></li>
           <li><a href="https://forms.gle/nB8PQUMGmictsqG4A" target="_blank" rel="noopener noreferrer">お問い合わせ</a></li>
         </ul>
