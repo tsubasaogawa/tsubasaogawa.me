@@ -1,5 +1,7 @@
 ---
-title: tsubasaogawa.me | Whiteout Engineering
+title: 小川 翼のクラウドインフラ支援
+description: >-
+  札幌を拠点に、AWS を活用したクラウドインフラの設計・構築・運用や業務効率化を支援する Whiteout Engineering の公式サイトです。
 ---
 ## 個人事業: Whiteout Engineering
 
@@ -11,7 +13,7 @@ title: tsubasaogawa.me | Whiteout Engineering
 - [理念・指針・メッセージ](/PHILOSOPHY/)
 - [お仕事のご相談](https://forms.gle/nB8PQUMGmictsqG4A)
 
-### Products
+### サービス・プロダクト
 
 #### Shirera - カーボンアウェア・スケジューラ
 
@@ -19,7 +21,8 @@ title: tsubasaogawa.me | Whiteout Engineering
 
 ---
 
-## About me
+## プロフィール
+{: #profile }
 
  ![SRE / Cloud Architect](https://img.shields.io/badge/Role-SRE_/_Cloud_Architect-orange?style=flat-square)  ![AWS Expert](https://img.shields.io/badge/AWS-Expert-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 
@@ -32,13 +35,12 @@ title: tsubasaogawa.me | Whiteout Engineering
 - **Web サービスのインフラ構築・運用**
 - **コンテナ・IaC (Infrastructure as Code) を用いたアーキテクチャの設計・構築**
 - **運用を見据えた技術選定**: 作って終わりではなく、未来に負債を残さない
-- 写真撮影 (アマチュアカメラマン歴 10 年+)
 
-### 不得意分野
+### 主なご支援内容
 
-- スマホアプリ開発
-- フロントエンド開発 (AI を使えば簡単なものはできるかもしれませんが期待しないでください)
-- SNS (ソーシャルネットワーク) 関係
+- AWS を中心としたクラウドインフラの設計・構築・運用
+- クラウド移行、コンテナ化、Infrastructure as Code (IaC) の導入
+- SRE・運用改善、技術選定やアーキテクチャに関する相談
 
 ### 興味
 
@@ -48,11 +50,12 @@ title: tsubasaogawa.me | Whiteout Engineering
 - **北海道への IT 支援**
 	- 自身の強みで大好きな地を支えていく。そして技術を未来につなぐ
 
-### More information
+### 関連情報
 
 - 北海道大学 大学院情報科学研究科 修士課程修了 (情報工学)
 	- 研究分野: 音声言語処理、自然言語処理
 - [職務経歴](https://github.com/tsubasaogawa/resume)
+- 写真撮影 (アマチュアカメラマン歴 10 年以上)
 - [GitHub](https://github.com/tsubasaogawa) / [Qiita](https://qiita.com/tsubasaogawa) / [前職のテックブログ記事](https://techblog.openwork.co.jp/archive/author/t_ogawa)
 - [フリーソフト活動 (過去)](https://www.vector.co.jp/vpack/browse/person/an026882.html)
     - 2002/11 新着ソフトレビュー ([送ろう](https://www.vector.co.jp/magazine/softnews/021116/n0211163.html))
