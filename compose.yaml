@@ -2,6 +2,7 @@ services:
   jekyll:
     build:
       context: ./public
+    entrypoint: []
     command: sleep infinity
     environment:
       PAGES_REPO_NWO: tsubasaogawa/tsubasaogawa.me
@@ -14,6 +15,7 @@ services:
   jekyll-serve:
     build:
       context: ./public
+    entrypoint: []
     command:
       - bundle
       - exec

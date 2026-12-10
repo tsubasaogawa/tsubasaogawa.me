@@ -1,0 +1,11 @@
+x-podman:
+  in_pod: false
+
+services:
+  jekyll:
+    network_mode: slirp4netns
+    userns_mode: keep-id
+
+  jekyll-serve:
+    network_mode: slirp4netns
+    userns_mode: keep-id
