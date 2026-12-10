@@ -135,6 +135,22 @@ body {
 
 // モバイル表示時 (横並び)
 @media screen and (max-width: 720px) {
+  header h1,
+  .page-content > h1 {
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .page-content > h2 {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .page-content > h3 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
   .site-nav {
     margin-top: 15px;
     margin-bottom: 15px;
