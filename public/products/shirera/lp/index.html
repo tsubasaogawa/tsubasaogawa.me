@@ -7,7 +7,7 @@ layout: null
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shirera - カーボンアウェアな計算インフラ</title>
+  <title>Shirera - 重い計算をクリーンな時間へ</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,8 +18,8 @@ layout: null
 
   <!-- OGP / Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Shirera - カーボンアウェアな計算インフラ">
-  <meta property="og:description" content="北海道のためのカーボンアウェアな計算インフラ。再エネ比率が高い時間帯に重い計算を自動シフトし、CO₂排出量を削減します。">
+  <meta property="og:title" content="Shirera - 重い計算をクリーンな時間へ">
+  <meta property="og:description" content="北海道の電力データに連動し、重い計算を炭素強度が低い時間帯へ自動シフト。タスクごとの CO₂ 排出見積もりも JSON で記録します。">
   <meta property="og:url" content="https://tsubasaogawa.me/products/shirera/lp/">
   <meta property="og:image" content="https://tsubasaogawa.me/products/shirera/lp/images/ogp.png">
   <meta property="og:image:width" content="1200">
@@ -29,8 +29,8 @@ layout: null
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Shirera - カーボンアウェアな計算インフラ">
-  <meta name="twitter:description" content="北海道のためのカーボンアウェアな計算インフラ。再エネ比率が高い時間帯に重い計算を自動シフトし、CO₂排出量を削減します。">
+  <meta name="twitter:title" content="Shirera - 重い計算をクリーンな時間へ">
+  <meta name="twitter:description" content="北海道の電力データに連動し、重い計算を炭素強度が低い時間帯へ自動シフト。タスクごとの CO₂ 排出見積もりも JSON で記録します。">
   <meta name="twitter:image" content="https://tsubasaogawa.me/products/shirera/lp/images/ogp.png">
 </head>
 
@@ -53,13 +53,13 @@ layout: null
     <div class="hero-content">
       <div class="hero-badge">
         <span class="badge-dot"></span>
-        <span class="badge-text">GX-ETS 対応</span>
+        <span class="badge-text">北海道電力データ連動</span>
       </div>
-      <h1 class="hero-headline">あなたの計算処理、<br>今日も石炭で動いています。</h1>
-      <p class="hero-sub">北海道の再生可能エネルギーと連動した、次世代計算タスクスケジューラ</p>
+      <h1 class="hero-headline">計算を止めずに、<br>CO₂ を減らす。</h1>
+      <p class="hero-sub">北海道の電力状況に合わせ、重い計算をクリーンな時間へ移す。排出量も自動で記録するスケジューラ。</p>
       <div class="hero-cta-row">
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdU1WNcX0tQPYgEXvC6SHtKkqRNBVVzVuX7y7vQ9niuWq9pHQ/viewform" class="hero-primary-cta">無料で開始 (お問い合わせください)</a>
-        <a href="#demo" class="hero-secondary-cta">デモを見る &rarr;</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdU1WNcX0tQPYgEXvC6SHtKkqRNBVVzVuX7y7vQ9niuWq9pHQ/viewform" class="hero-primary-cta">PoC 導入を相談する</a>
+        <a href="#demo" class="hero-secondary-cta">動作を見る &rarr;</a>
       </div>
     </div>
   </section>
@@ -68,24 +68,24 @@ layout: null
   <section id="problem" class="problem">
     <div class="problem-header">
       <span class="problem-label">PROBLEM</span>
-      <h2 class="problem-title">ESG 報告書に、ITインフラの排出量が書けない。<br>それは、経営リスクだ。</h2>
-      <p class="problem-desc">2026 年 4 月、GX 排出量取引制度（GX-ETS）が本格始動。<br>計算処理の CO₂ 排出量を定量的に示せない企業は、ステークホルダーへの説明責任を果たせない。</p>
+      <h2 class="problem-title">計算の CO₂ 排出量が見えなければ、<br>削減も報告も進まない。</h2>
+      <p class="problem-desc">AI 推論、データ処理、バッチ処理。重い計算ほど電力を使う一方、<br>いつ・どれだけ排出したかをタスク単位で追えていない。</p>
     </div>
     <div class="problem-cards">
       <div class="card">
         <span class="card-num">01</span>
-        <h3 class="card-title">重い計算の環境負荷が<br>見えない・制御できない</h3>
-        <p class="card-desc">どれだけ CO₂ を排出しているか分からず、<br>ESG 報告や CN 目標達成の妨げになっている。</p>
+        <h3 class="card-title">タスクごとの排出量が<br>記録されていない</h3>
+        <p class="card-desc">実行時間と電力条件を残さなければ、<br>削減効果も報告根拠も説明できない。</p>
       </div>
       <div class="card">
         <span class="card-num">02</span>
-        <h3 class="card-title">重い計算処理のタイミング<br>最適化ができていない</h3>
-        <p class="card-desc">重い処理を電力の汚い時間帯に実行してしまい、<br>無駄に CO₂ を排出している。</p>
+        <h3 class="card-title">実行タイミングを<br>電力状況に合わせられない</h3>
+        <p class="card-desc">固定スケジュールでは、再生可能エネルギーが<br>使いやすい時間帯を逃してしまう。</p>
       </div>
       <div class="card">
         <span class="card-num">03</span>
-        <h3 class="card-title">グリーン化のための<br>開発コストが高い</h3>
-        <p class="card-desc">カーボンアウェアな基盤を構築する余裕がない。</p>
+        <h3 class="card-title">低炭素化に<br>専用開発が必要</h3>
+        <p class="card-desc">既存の処理に時間シフトを組み込みたくても、<br>基盤づくりと運用の手間が重い。</p>
       </div>
     </div>
   </section>
@@ -94,23 +94,23 @@ layout: null
   <section id="features" class="features">
     <div class="feat-header">
       <span class="feat-label">SOLUTION</span>
-      <h2 class="feat-title">計算を待ち、地球を守る。</h2>
-      <p class="feat-sub">3 つのコアモジュールが連携し、計算ワークフローを丸ごとグリーン化する。</p>
+      <h2 class="feat-title">クリーンな時間を見つけ、計算を動かす。</h2>
+      <p class="feat-sub">Shirera は、北海道の需給データから実行タイミングを判断し、結果をタスクごとの排出記録として残す。</p>
     </div>
 
     <!-- Feature 1 -->
     <div class="feat-block">
       <div class="feat-left">
         <div class="feat-content">
-          <div class="feat-tag">① Grid Sensor &amp; Temporal Shifting Engine</div>
-          <h3 class="feat-block-title">リアルタイム炭素強度推定<br>＆自動遅延スケジューラ</h3>
+          <div class="feat-tag">① Clean-Time Scheduling</div>
+          <h3 class="feat-block-title">CO₂ が低い時間まで<br>自動で待機・実行</h3>
           <p class="feat-block-desc">
-            北海道電力の公開データから炭素強度（gCO₂e/kWh）をリアルタイムに推定*¹。<br>重い処理を再エネ発電のピーク時まで自動で賢く遅延実行します。
+            北海道電力の公開データから炭素強度を 5 分ごとに推定*¹。<br>設定した上限を下回るまでタスクを待機し、自動で実行する。
           </p>
           <p class="feat-footnote">
-            *¹ 炭素強度 = 350 + (300 · R_demand) - (500 · R_solar)  [gCO₂e/kWh]<br>
-            &nbsp;&nbsp;&nbsp;R_demand: 需要飽和度 (3k-5.5k MW), R_solar: 太陽光発電/総需要比<br>
-            &nbsp;&nbsp;&nbsp;(HEPCO Public Data より 5分間隔で動的推定)
+            *¹ 炭素強度 = 300 + (300 × R_demand) - (500 × R_solar) [gCO₂e/kWh]<br>
+            &nbsp;&nbsp;&nbsp;R_demand: 需要の正規化値（2,700–5,500 MW）, R_solar: 太陽光発電量/総需要<br>
+            &nbsp;&nbsp;&nbsp;北海道電力の公開データを 5 分間隔で取得。推定値の下限は 200 gCO₂e/kWh。
           </p>
         </div>
       </div>
@@ -123,10 +123,10 @@ layout: null
     <div class="feat-block reverse">
       <div class="feat-left">
         <div class="feat-content">
-          <div class="feat-tag">② Time-Based Emissions Tracker</div>
-          <h3 class="feat-block-title">時間ベース排出量証明書<br>自動発行</h3>
+          <div class="feat-tag">② Emissions Recording</div>
+          <h3 class="feat-block-title">タスクごとの排出量を<br>JSON で自動記録</h3>
           <p class="feat-block-desc">
-            ESG 報告書の作成を手助け。<br><br>計算タスク完了後、実行時間ベースの CO₂ 排出量を JSON ファイルで発行。<br>GX-ETS 準拠フォーマットで報告資料にそのまま活用できます。
+            実行時間、推定消費電力、実行時の炭素強度から CO₂ 排出量を算定。<br>完了時に保存する JSON は、ESG 報告や GX-ETS 対応の検討材料になる。
           </p>
         </div>
       </div>
@@ -139,10 +139,10 @@ layout: null
     <div class="feat-block">
       <div class="feat-left">
         <div class="feat-content">
-          <div class="feat-tag">③ Secure Execution</div>
-          <h3 class="feat-block-title">最小限の外部通信</h3>
+          <div class="feat-tag">③ Minimal Network Access</div>
+          <h3 class="feat-block-title">必要な通信を、最小限に。</h3>
           <p class="feat-block-desc">
-            外部への通信は、北海道電力の公開データ取得のみ。<br><br>その他の不要なネットワークアクセスは一切発生しないため、<br>社内のセキュアな環境でも安全に導入・運用できます。
+            北海道電力の公開データ取得を除き、常時の外部通信を前提としない構成。<br>既存環境のネットワーク制約を保ったまま導入できる。
           </p>
         </div>
       </div>
@@ -155,22 +155,22 @@ layout: null
   <!-- Stats -->
   <section class="stats">
     <span class="stats-label">IMPACT</span>
-    <h2 class="stats-title">グリーンは、もう言い訳じゃない。戦略だ。</h2>
+    <h2 class="stats-title">低炭素化を、日々の運用に。</h2>
     <div class="stats-row">
       <div class="stat">
-        <span class="stat-num">最大50%</span>
-        <span class="stat-tagline">CO₂ 排出を削減</span>
-        <span class="stat-label">※ 北海道電力管内の電源構成推移に基づく推定最大値</span>
+        <span class="stat-num">最大 50%</span>
+        <span class="stat-tagline">実行時間の移動による CO₂ 削減</span>
+        <span class="stat-label">※ 電源構成の変動幅に基づく推定最大値。実際の削減率は条件による。</span>
       </div>
       <div class="stat">
-        <span class="stat-num">自動記録</span>
-        <span class="stat-tagline">負荷に連動した排出量を記録し、報告書に活用</span>
-        <span class="stat-label">※ 実測電力と系統炭素強度の統合推定</span>
+        <span class="stat-num">タスクごと</span>
+        <span class="stat-tagline">実行条件と CO₂ 推定値を自動記録</span>
+        <span class="stat-label">※ 実行時間、推定電力、系統炭素強度から算定</span>
       </div>
       <div class="stat">
-        <span class="stat-num">即導入</span>
-        <span class="stat-tagline">既存コードはそのまま、簡単な設定で利用開始</span>
-        <span class="stat-label">&nbsp;</span>
+        <span class="stat-num">設定だけ</span>
+        <span class="stat-tagline">既存コードを変えずに導入</span>
+        <span class="stat-label">※ MCP・バッチ処理など既存ワークフローに接続</span>
       </div>
     </div>
   </section>
@@ -178,18 +178,18 @@ layout: null
   <!-- Demo -->
   <section id="demo" class="demo">
     <div class="demo-header">
-      <span class="demo-label">LIVE DEMO</span>
-      <h2 class="demo-title">直感的な操作で、サステナブルな開発を。</h2>
-      <p class="demo-caution">画面は開発中のものです</p>
+      <span class="demo-label">DEMO</span>
+      <h2 class="demo-title">待機・承認・記録の流れを確認。</h2>
+      <p class="demo-caution">開発中の画面です</p>
     </div>
     <div class="demo-content">
       <div class="demo-screenshot-container">
         <img class="demo-screenshot" src="./images/dashboard.gif" alt="Dashboard Monitoring">
-        <p class="demo-screenshot-label">リアルタイムで炭素強度や承認待ちタスクが確認できるダッシュボード</p>
+        <p class="demo-screenshot-label">炭素強度と承認待ちタスクを、ひとつのダッシュボードで確認</p>
       </div>
       <div class="demo-screenshot-container">
         <img class="demo-screenshot" src="./images/terminal.gif" alt="Terminal Demo">
-        <p class="demo-screenshot-label">ターミナルからシステム起動・計算タスクのキューを投入するデモ</p>
+        <p class="demo-screenshot-label">ターミナルからタスクを投入し、低炭素時間帯まで待機する流れ</p>
       </div>
     </div>
   </section>
@@ -198,11 +198,11 @@ layout: null
   <section id="cta" class="final-cta">
     <div class="cta-overlay"></div>
     <div class="cta-box">
-      <span class="cta-label">GET STARTED</span>
-      <h2 class="cta-title">北海道の再エネを、<br>あなたのインフラに。</h2>
-      <p class="cta-desc">数行の設定で既存システムやバッチ処理に今すぐ導入できます。<br>MCP 対応 (β) で AI エージェントからの直接利用も可能。<br>現在 PoC 段階のため、個別に導入支援します。</p>
+      <span class="cta-label">POC</span>
+      <h2 class="cta-title">重い計算を、<br>クリーンな時間へ。</h2>
+      <p class="cta-desc">既存のバッチ処理や AI エージェントに、少ない設定で組み込める。<br>MCP 対応（β）で、エージェントから直接利用可能。<br>PoC 段階のため、導入条件や運用方法を個別にご案内する。</p>
       <div class="cta-buttons">
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdU1WNcX0tQPYgEXvC6SHtKkqRNBVVzVuX7y7vQ9niuWq9pHQ/viewform" class="cta-main">無料で開始 (お問い合わせ)</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdU1WNcX0tQPYgEXvC6SHtKkqRNBVVzVuX7y7vQ9niuWq9pHQ/viewform" class="cta-main">PoC 導入を相談する</a>
       </div>
     </div>
   </section>
@@ -274,7 +274,7 @@ layout: null
           <div class="footer-logo-mark"><span class="footer-logo-icon">⚡</span></div>
           <span class="footer-logo-name">Shirera</span>
         </div>
-        <p class="footer-tagline">北海道のためのカーボンアウェアな計算インフラ</p>
+        <p class="footer-tagline">北海道の電力状況と連動する、カーボンアウェア・スケジューラ</p>
       </div>
     </div>
     <div class="footer-divider"></div>
