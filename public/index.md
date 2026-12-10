@@ -1,7 +1,14 @@
 ---
-title: tsubasaogawa.me | Whiteout Engineering
+title: Whiteout Engineering
+description: >-
+  札幌を拠点に、AWS を活用したクラウドインフラの設計・構築・運用や業務効率化を支援する Whiteout Engineering
 ---
-## 個人事業: Whiteout Engineering
+
+# Whiteout Engineering
+
+---
+
+## 事業
 
 上場企業を支えてきた技術力と、個人事業主ならではのきめ細やかなサービスで、北海道の業務効率化や新たなサービス開発といった挑戦を強力に後押し。
 
@@ -11,7 +18,7 @@ title: tsubasaogawa.me | Whiteout Engineering
 - [理念・指針・メッセージ](/PHILOSOPHY/)
 - [お仕事のご相談](https://forms.gle/nB8PQUMGmictsqG4A)
 
-### Products
+### プロダクト
 
 #### Shirera - カーボンアウェア・スケジューラ
 
@@ -19,7 +26,8 @@ title: tsubasaogawa.me | Whiteout Engineering
 
 ---
 
-## About me
+## プロフィール
+{: #profile }
 
  ![SRE / Cloud Architect](https://img.shields.io/badge/Role-SRE_/_Cloud_Architect-orange?style=flat-square)  ![AWS Expert](https://img.shields.io/badge/AWS-Expert-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 
@@ -29,26 +37,26 @@ title: tsubasaogawa.me | Whiteout Engineering
 
 ### 得意分野
 
-- **Web サービスのインフラ構築・運用**
-- **コンテナ・IaC (Infrastructure as Code) を用いたアーキテクチャの設計・構築**
-- **運用を見据えた技術選定**: 作って終わりではなく、未来に負債を残さない
-- 写真撮影 (アマチュアカメラマン歴 10 年+)
+- Web サービスのインフラ構築・運用、セキュリティ対策
+- コンテナ・IaC (Infrastructure as Code) を用いたアーキテクチャの設計・構築
 
-### 不得意分野
+「作って終わりではなく、未来に負債を残さない」システムづくりに定評。
 
-- スマホアプリ開発
-- フロントエンド開発 (AI を使えば簡単なものはできるかもしれませんが期待しないでください)
-- SNS (ソーシャルネットワーク) 関係
+### 主なご支援内容
+
+- AWS を中心としたクラウドインフラの設計・構築・運用
+- クラウド移行、コンテナ化、IaC の導入支援
+- SRE・運用改善、技術選定やアーキテクチャに関する相談
 
 ### 興味
 
-- **AI で運用しやすいクラウドインフラの構築**
-	- 人口減少社会をふまえ、最小の人員でシステムのインフラを効率よく運用できる仕組みを模索
+- AI で運用しやすいクラウドインフラの構築
+	- 人口減少社会をふまえ、最小の人員でシステムを効率よく運用できる仕組みを模索
 	- AI にも人間にもフレンドリーなコードは 5 年後、10 年後の資産となる
-- **北海道への IT 支援**
+- IT を通じた北海道への貢献
 	- 自身の強みで大好きな地を支えていく。そして技術を未来につなぐ
 
-### More information
+### 関連情報
 
 - 北海道大学 大学院情報科学研究科 修士課程修了 (情報工学)
 	- 研究分野: 音声言語処理、自然言語処理

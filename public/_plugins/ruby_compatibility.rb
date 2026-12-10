@@ -1,10 +1,14 @@
 # frozen_string_literal: true
 
-# Liquid 4 expects Object#tainted? on Ruby versions where the method was removed.
+# Liquid 4 expects taint APIs on Ruby versions where they were removed.
 class Object
   def tainted?
     false
   end unless method_defined?(:tainted?)
+
+  def untaint
+    self
+  end unless method_defined?(:untaint)
 end
 
 class String

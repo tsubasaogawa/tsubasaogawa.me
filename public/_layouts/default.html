@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ site.lang | default: "en-US" }}">
+<html lang="{{ site.lang | default: "ja" }}">
 
 <head>
   <meta charset="UTF-8">
@@ -19,13 +19,13 @@
   <link rel="apple-touch-icon" sizes="144x144" href="/assets/image/favicon/apple-icon-144x144.png">
   <link rel="apple-touch-icon" sizes="152x152" href="/assets/image/favicon/apple-icon-152x152.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/image/favicon/apple-icon-180x180.png">
-  <link rel="icon" type="image/png" sizes="192x192"  href="/assets/image/favicon/androidicon-192x192.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/image/favicon/android-icon-192x192.png' | relative_url }}">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/image/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="96x96" href="/assets/image/favicon/favicon-96x96.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/assets/image/favicon/favicon-16x16.png">
   <link rel="manifest" href="/manifest.json">
   <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="msapplication-TileImage" content="/ms-icon-144x144.png">
+  <meta name="msapplication-TileImage" content="{{ '/assets/image/favicon/ms-icon-144x144.png' | relative_url }}">
   <meta name="theme-color" content="#ffffff">
 </head>
 
@@ -41,20 +41,20 @@
       {% endif %}
 
       {% if site.logo %}
-      <img src="{{site.logo | relative_url}}" alt="Logo" />
+      <img class="site-logo" src="{{ site.logo | relative_url }}" alt="{{ site.title | escape }}" />
       {% endif %}
 
       <nav class="site-nav">
         <ul>
           <li><a href="{{ "/" | relative_url }}">ホーム</a></li>
           <li><a href="{{ "/#個人事業-whiteout-engineering" | relative_url }}">個人事業</a></li>
-          <li><a href="{{ "/#about-me" | relative_url }}">About me</a></li>
+          <li><a href="{{ "/#profile" | relative_url }}">プロフィール</a></li>
           <li><a href="{{ "/articles/" | relative_url }}">雑記</a></li>
           <li><a href="https://forms.gle/nB8PQUMGmictsqG4A" target="_blank" rel="noopener noreferrer">お問い合わせ</a></li>
         </ul>
       </nav>
     </header>
-    <section>
+    <section class="page-content">
       {{ content }}
     </section>
     <footer></footer>

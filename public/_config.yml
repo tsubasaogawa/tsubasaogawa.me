@@ -1,5 +1,7 @@
-title: tsubasaogawa.me
-description: Whiteout Engineering
+title: Whiteout Engineering
+description: >-
+  札幌を拠点に、AWS を中心としたクラウドインフラの設計・構築・運用や業務効率化を支援する小川 翼の個人事業です。
+lang: ja
 repository: tsubasaogawa/tsubasaogawa.me
 logo: /assets/image/logo.png
 

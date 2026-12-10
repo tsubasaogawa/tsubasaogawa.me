@@ -2,6 +2,16 @@
 layout: default
 ---
 
-<h2><a href="{% link articles/index.md %}">articles</a> &gt; {{ page.date | date: "%Y-%m-%d" }} {{ page.title }}</h2>
+<nav class="post-breadcrumb" aria-label="パンくずリスト">
+  <ol>
+    <li><a href="{% link articles/index.md %}">雑記</a></li>
+    <li aria-current="page">{{ page.title | escape }}</li>
+  </ol>
+</nav>
 
-{{ content }}
+<time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y年%-m月%-d日" }}</time>
+<h1 class="post-title">{{ page.title | escape }}</h1>
+
+<article class="post-content">
+  {{ content }}
+</article>

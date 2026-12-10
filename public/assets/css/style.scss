@@ -7,6 +7,19 @@ html {
   scroll-behavior: smooth;
 }
 
+body {
+  color: #4a4a4a;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.site-logo {
+  display: block;
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 16px;
+}
 
 .site-nav {
   margin-top: 20px;
@@ -26,6 +39,88 @@ html {
   }
 }
 
+.article-list {
+  list-style: none;
+  padding: 0;
+}
+
+.article-list-item {
+  border-bottom: 1px solid #e5e5e5;
+  padding: 16px 0 20px;
+
+  h2 {
+    font-size: 1.2rem;
+    line-height: 1.4;
+    margin: 0 0 6px;
+  }
+
+  time {
+    color: #666;
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+  }
+
+  p {
+    margin-bottom: 0;
+  }
+}
+
+.post-breadcrumb {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+
+  ol {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li + li::before {
+    content: "/";
+    margin-right: 6px;
+  }
+}
+
+.post-date {
+  color: #666;
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.post-title {
+  line-height: 1.3;
+  margin-bottom: 28px;
+}
+
+.post-content {
+  color: #3f4650;
+  font-size: 1.0625rem;
+  line-height: 1.85;
+
+  p,
+  ul,
+  ol,
+  blockquote {
+    margin-bottom: 1.5em;
+  }
+
+  h2 {
+    line-height: 1.35;
+    margin: 2.2em 0 0.8em;
+  }
+
+  h3 {
+    line-height: 1.4;
+    margin: 2em 0 0.75em;
+  }
+}
+
 // PC 表示時 (縦並び)
 @media screen and (min-width: 721px) {
   .site-nav {
@@ -40,6 +135,22 @@ html {
 
 // モバイル表示時 (横並び)
 @media screen and (max-width: 720px) {
+  header h1,
+  .page-content > h1 {
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .page-content > h2 {
+    font-size: 22px;
+    line-height: 1.4;
+  }
+
+  .page-content > h3 {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
   .site-nav {
     margin-top: 15px;
     margin-bottom: 15px;
@@ -52,5 +163,18 @@ html {
     li {
       margin: 0;
     }
+
+    a {
+      align-items: center;
+      box-sizing: border-box;
+      display: flex;
+      min-height: 44px;
+      padding: 8px 10px;
+    }
+  }
+
+  .site-logo {
+    width: 144px;
+    margin-bottom: 12px;
   }
 }
