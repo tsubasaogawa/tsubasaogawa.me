@@ -10,9 +10,9 @@ description: >-
 
 ## 事業
 
-上場企業を支えてきた技術力と、個人事業主ならではのきめ細やかなサービスで、北海道の業務効率化や新たなサービス開発といった挑戦を強力に後押し。
+上場企業を支えてきた技術力と、個人事業主ならではのきめ細やかなサービスで、北海道の課題解決を推進。
 
-- 事業内容: IT システム開発・運用およびコンサルティング、ランディングページ作成など
+- 事業内容: IT システム開発・運用およびコンサルティングなど
 - 札幌商工会議所 会員
 - 適格請求書発行事業者
 - [理念・指針・メッセージ](/PHILOSOPHY/)
@@ -30,6 +30,8 @@ description: >-
 {: #profile }
 
  ![SRE / Cloud Architect](https://img.shields.io/badge/Role-SRE_/_Cloud_Architect-orange?style=flat-square)  ![AWS Expert](https://img.shields.io/badge/AWS-Expert-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+
+ニフティ株式会社 (サーバーサイドエンジニア)、オープンワーク株式会社 (グループマネージャー) を経て独立。
 
 クラウドインフラエンジニアとして 10 年以上の経験を持ち、特に AWS を活用した大規模 Web サービスの設計・構築・運用に強み。
 
