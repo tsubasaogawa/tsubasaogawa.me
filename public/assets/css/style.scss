@@ -313,6 +313,10 @@ section.page-content {
     margin-top: var(--space-3);
   }
 
+  > .home-news + h2 {
+    margin-top: var(--space-4);
+  }
+
   > h2:first-child {
     margin-top: 0;
   }
@@ -364,6 +368,58 @@ section.page-content {
   > :last-child {
     margin-bottom: 0;
   }
+}
+
+// トップページの最新お知らせバー（1件のみ・1行ベース）
+.home-news {
+  align-items: center;
+  background-color: var(--color-gray-50);
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem var(--space-2);
+  margin: 0 0 var(--space-3);
+  max-width: 740px;
+  padding: 0.375rem var(--space-2);
+}
+
+.home-news-label {
+  background-color: var(--color-blue-100);
+  border-radius: var(--radius-xs);
+  color: var(--color-blue-1000);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  padding: 0.125rem 0.5rem;
+  white-space: nowrap;
+}
+
+.home-news-date {
+  color: var(--color-gray-700);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.home-news-link {
+  align-items: center;
+  display: inline-flex;
+  flex: 1 1 auto;
+  font-size: 0.9375rem;
+  min-height: 44px;
+  min-width: 0;
+}
+
+.home-news-more {
+  align-items: center;
+  display: inline-flex;
+  font-size: 0.875rem;
+  margin-left: auto;
+  min-height: 44px;
+  white-space: nowrap;
 }
 
 .anchorjs-link {
@@ -792,6 +848,11 @@ footer.site-footer {
     padding: var(--space-2);
   }
 
+  .home-news {
+    gap: 0.125rem var(--space-1);
+    padding: 0.375rem var(--space-2);
+  }
+
   header.site-header h1,
   section.page-content > h1,
   .post-title {
@@ -828,6 +889,7 @@ footer.site-footer {
   }
 
   .home-card,
+  .home-news,
   .post-toc,
   .post-toc-list {
     border-color: CanvasText;

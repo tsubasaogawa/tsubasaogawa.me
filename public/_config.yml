@@ -15,9 +15,19 @@ plugins:
 
 permalink: /articles/:year/:month/:day/:title/
 
+collections:
+  news:
+    output: true
+    permalink: /news/:year/:month/:day/:title/
+
 defaults:
   - scope:
       path: "_posts"
       type: "posts"
+    values:
+      layout: "post"
+  - scope:
+      path: ""
+      type: "news"
     values:
       layout: "post"

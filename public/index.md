@@ -6,7 +6,16 @@ description: >-
 
 # Whiteout Engineering
 
----
+{% assign latest_news = site.news | sort: "date" | reverse %}
+{% if latest_news.size > 0 %}
+{% assign latest = latest_news.first %}
+<aside class="home-news" aria-label="最新のお知らせ">
+  <span class="home-news-label">お知らせ</span>
+  <time class="home-news-date" datetime="{{ latest.date | date_to_xmlschema }}">{{ latest.date | date: "%Y年%-m月%-d日" }}</time>
+  <a class="home-news-link" href="{{ latest.url | relative_url }}">{{ latest.title | escape }}</a>
+  <a class="home-news-more" href="{{ "/news/" | relative_url }}">一覧</a>
+</aside>
+{% endif %}
 
 ## 事業
 
