@@ -3,78 +3,457 @@
 
 @import "jekyll-theme-minimal";
 
+// Digital Agency Design System (DADS) に基づくデザイントークン
+:root {
+  --font-sans: "Noto Sans JP", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "Noto Sans Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  // Color Palette (DADS Primitive / Neutral)
+  --color-blue-100: #d9e6ff;
+  --color-blue-200: #c5d7fb;
+  --color-blue-900: #0017c1;
+  --color-blue-1000: #00118f;
+  --color-blue-1200: #000060;
+  --color-yellow-300: #ffd43d;
+  --color-magenta-1000: #6c006c;
+  --color-orange-1000: #8b3200;
+
+  --color-gray-50: #f2f2f2;
+  --color-gray-100: #e6e6e6;
+  --color-gray-200: #cccccc;
+  --color-gray-300: #b3b3b3;
+  --color-gray-536: #767676; // WCAG AA 4.5:1 境界
+  --color-gray-600: #666666;
+  --color-gray-700: #4d4d4d;
+  --color-gray-800: #333333; // 本文標準（純黒 #000 を避ける）
+  --color-gray-900: #1a1a1a;
+
+  // Spacing Modular Scale (8px 基準)
+  --space-1: 0.5rem;   // 8px
+  --space-2: 1rem;     // 16px
+  --space-3: 1.5rem;   // 24px
+  --space-4: 2rem;     // 32px
+  --space-6: 3rem;     // 48px
+  --space-8: 4rem;     // 64px
+
+  // Corner Shapes
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  color: #4a4a4a;
-  font-size: 16px;
+  background-color: #ffffff;
+  color: var(--color-gray-800);
+  font-family: var(--font-sans);
+  font-feature-settings: normal; // DADS 標準のベタ組
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
   line-height: 1.75;
+  padding: var(--space-6) var(--space-3) var(--space-8);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--color-gray-900);
+  font-weight: 700;
+}
+
+strong {
+  color: var(--color-gray-900);
+  font-weight: 700;
+}
+
+// 最小フォントサイズ 14px ルール（テーマの 11px 指定を上書き）
+small,
+kbd {
+  font-size: 0.875rem;
+}
+
+kbd {
+  line-height: 1.2;
+  padding: 0.15em 0.45em;
+}
+
+hr {
+  background: var(--color-gray-100);
+  border: 0;
+  height: 1px;
+  margin: var(--space-4) 0;
+}
+
+p,
+ul,
+ol {
+  margin: 0 0 var(--space-3);
+}
+
+// リンク 5 状態（Default / Visited / Hover / Active / Focus）
+a {
+  color: var(--color-blue-1000);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:visited {
+  color: var(--color-magenta-1000);
+}
+
+a:active {
+  color: var(--color-orange-1000);
+}
+
+a:focus {
+  font-weight: inherit;
+}
+
+a:focus-visible {
+  background-color: var(--color-yellow-300);
+  border-radius: 2px;
+  color: var(--color-gray-900);
+  outline: 3px solid var(--color-gray-900);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) {
+  a:hover {
+    color: var(--color-blue-900);
+    font-weight: inherit; // hover によるウェイト変化（領域がたつき）を防止
+    text-decoration: underline;
+    text-decoration-thickness: 3px;
+  }
+}
+
+// jekyll-theme-minimal の 2 カラム固定幅 (860px / 270px + 500px) を上書きし、
+// 1 カラム中央配置・本文最大幅 740px にする
+div.wrapper {
+  margin: 0 auto;
+  max-width: 740px;
+  width: 100%;
+}
+
+header.site-header {
+  align-items: center;
+  border-bottom: 1px solid var(--color-gray-100);
+  display: flex;
+  float: none;
+  gap: var(--space-3);
+  justify-content: space-between;
+  margin-bottom: var(--space-6);
+  padding: 0 0 var(--space-3);
+  position: static;
+  width: auto;
+}
+
+.site-brand {
+  display: inline-block;
+  flex-shrink: 0;
+  line-height: 0;
+  text-decoration: none;
+
+  &:focus-visible {
+    background-color: transparent;
+    border-radius: var(--radius-xs);
+    box-shadow: 0 0 0 2px var(--color-yellow-300);
+    outline: 4px solid var(--color-gray-900);
+    outline-offset: 2px;
+  }
 }
 
 .site-logo {
   display: block;
-  width: 180px;
-  max-width: 100%;
   height: auto;
-  margin: 0 auto 16px;
+  margin: 0;
+  max-width: 100%;
+  width: 112px;
 }
 
 .site-nav {
-  margin-top: 20px;
+  margin: 0;
 
   ul {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-1) var(--space-3);
     list-style: none;
+    margin: 0;
     padding: 0;
+    position: static;
+  }
+
+  li {
     margin: 0;
   }
 
   a {
-    font-weight: bold;
+    color: var(--color-gray-900);
+    font-weight: 700;
     text-decoration: none;
-    &:hover {
-      text-decoration: underline;
+    white-space: nowrap;
+
+    &:visited {
+      color: var(--color-gray-900);
+    }
+
+    &:active {
+      color: var(--color-blue-1200);
     }
   }
 }
 
-.article-list {
-  list-style: none;
-  padding: 0;
+.site-nav-external {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.25rem;
 }
 
-.article-list-item {
-  border-bottom: 1px solid #e5e5e5;
-  padding: 16px 0 20px;
+.external-link-icon {
+  flex-shrink: 0;
+}
 
-  h2 {
-    font-size: 1.2rem;
+@media (hover: hover) {
+  .site-nav a:hover {
+    color: var(--color-blue-1000);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+}
+
+section.page-content {
+  border: 0;
+  float: none;
+  margin: 0;
+  padding: 0 0 var(--space-6);
+  position: static;
+  width: 100%;
+
+  img {
+    height: auto;
+    vertical-align: bottom;
+  }
+
+  > h1 {
+    font-size: 2rem;
+    letter-spacing: 0.01em;
     line-height: 1.4;
-    margin: 0 0 6px;
+    margin: 0 0 var(--space-3);
   }
 
-  time {
-    color: #666;
-    display: block;
-    font-size: 0.9rem;
-    margin-bottom: 6px;
+  > h2 {
+    font-size: 1.625rem;
+    letter-spacing: 0.02em;
+    line-height: 1.45;
+    margin: var(--space-6) 0 var(--space-2);
+    padding-left: 0.75em;
+    position: relative;
+
+    &::before {
+      background-color: var(--color-blue-900);
+      border-radius: 2px;
+      bottom: 0.2em;
+      content: "";
+      left: 0;
+      position: absolute;
+      top: 0.2em;
+      width: 4px;
+    }
   }
 
-  p {
+  > h3 {
+    font-size: 1.25rem;
+    letter-spacing: 0.02em;
+    line-height: 1.5;
+    margin: var(--space-4) 0 var(--space-2);
+  }
+
+  > h4 {
+    color: var(--color-gray-800);
+    font-size: 1.125rem;
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+    margin: var(--space-3) 0 var(--space-1);
+  }
+
+  > hr + h2 {
+    margin-top: var(--space-3);
+  }
+
+  > h2:first-child {
+    margin-top: 0;
+  }
+
+  li {
+    margin-bottom: 0.4em;
+  }
+
+  li > ul,
+  li > ol {
+    margin-bottom: 0.4em;
+    margin-top: 0.4em;
+  }
+}
+
+.anchorjs-link {
+  color: var(--color-gray-536);
+  text-decoration: none;
+
+  &:visited {
+    color: var(--color-gray-536);
+  }
+}
+
+@media (hover: hover) {
+  .anchorjs-link:hover {
+    color: var(--color-blue-1000);
+    text-decoration: none;
+  }
+}
+
+blockquote {
+  background-color: var(--color-gray-50);
+  border-left: 4px solid var(--color-gray-300);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  color: var(--color-gray-800);
+  font-style: normal;
+  margin: 0 0 var(--space-3);
+  padding: var(--space-2) var(--space-3);
+
+  > :last-child {
     margin-bottom: 0;
   }
 }
 
+code,
+pre {
+  color: var(--color-gray-900);
+  font-family: var(--font-mono);
+  font-size: 0.9375rem;
+}
+
+code {
+  background-color: var(--color-gray-50);
+  border-radius: var(--radius-xs);
+  padding: 0.15em 0.4em;
+}
+
+pre {
+  background-color: var(--color-gray-50);
+  border: 1px solid var(--color-gray-100);
+  border-radius: var(--radius-sm);
+  line-height: 1.55;
+  margin: 0 0 var(--space-3);
+  overflow-x: auto;
+  padding: var(--space-2) 1.25rem;
+
+  code {
+    background-color: transparent;
+    border-radius: 0;
+    font-size: 0.875rem;
+    padding: 0;
+  }
+}
+
+table {
+  border-collapse: collapse;
+  margin: 0 0 var(--space-3);
+  width: 100%;
+}
+
+th,
+td {
+  border-bottom: 1px solid var(--color-gray-200);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  padding: 0.625rem 0.875rem;
+  text-align: left;
+}
+
+th {
+  background-color: var(--color-gray-50);
+  border-bottom: 2px solid var(--color-gray-300);
+  color: var(--color-gray-900);
+  font-weight: 700;
+}
+
+footer {
+  bottom: auto;
+  float: none;
+  position: static;
+  width: auto;
+}
+
+.article-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.article-list-item {
+  border-bottom: 1px solid var(--color-gray-100);
+  padding: var(--space-3) 0;
+
+  h2 {
+    font-size: 1.25rem;
+    letter-spacing: 0.02em;
+    line-height: 1.5;
+    margin: 0 0 0.375rem;
+
+    a {
+      color: var(--color-blue-1000);
+      text-decoration: none;
+
+      &:visited {
+        color: var(--color-blue-1000);
+      }
+    }
+  }
+
+  time {
+    color: var(--color-gray-536);
+    display: block;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin-bottom: 0.375rem;
+  }
+
+  p {
+    color: var(--color-gray-700);
+    margin-bottom: 0;
+  }
+}
+
+@media (hover: hover) {
+  .article-list-item h2 a:hover {
+    color: var(--color-blue-900);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+  }
+}
+
 .post-breadcrumb {
-  color: #666;
-  font-size: 0.9rem;
-  margin-bottom: 16px;
+  color: var(--color-gray-536);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin-bottom: var(--space-2);
 
   ol {
+    align-items: center;
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
+    gap: 0.375rem;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -82,86 +461,119 @@ body {
 
   li + li::before {
     content: "/";
-    margin-right: 6px;
+    margin-right: 0.375rem;
   }
 }
 
 .post-date {
-  color: #666;
+  color: var(--color-gray-536);
   display: block;
-  font-size: 0.9rem;
-  margin-bottom: 6px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin-bottom: 0.375rem;
 }
 
 .post-title {
-  line-height: 1.3;
-  margin-bottom: 28px;
+  font-size: 2rem;
+  letter-spacing: 0.01em;
+  line-height: 1.4;
+  margin: 0 0 var(--space-4);
 }
 
 .post-content {
-  color: #3f4650;
-  font-size: 1.0625rem;
-  line-height: 1.85;
+  color: var(--color-gray-800);
+  font-size: 1.0625rem; // 17px (DADS Standard 本文ベース相当)
+  letter-spacing: 0.02em;
+  line-height: 1.8;
 
   p,
   ul,
   ol,
   blockquote {
-    margin-bottom: 1.5em;
+    margin-bottom: var(--space-3);
   }
 
   h2 {
-    line-height: 1.35;
-    margin: 2.2em 0 0.8em;
+    font-size: 1.625rem;
+    letter-spacing: 0.02em;
+    line-height: 1.45;
+    margin: var(--space-6) 0 var(--space-2);
+    padding-left: 0.75em;
+    position: relative;
+
+    &::before {
+      background-color: var(--color-blue-900);
+      border-radius: 2px;
+      bottom: 0.2em;
+      content: "";
+      left: 0;
+      position: absolute;
+      top: 0.2em;
+      width: 4px;
+    }
   }
 
   h3 {
-    line-height: 1.4;
-    margin: 2em 0 0.75em;
+    font-size: 1.25rem;
+    letter-spacing: 0.02em;
+    line-height: 1.5;
+    margin: var(--space-4) 0 var(--space-2);
+  }
+
+  h4 {
+    color: var(--color-gray-800);
+    font-size: 1.125rem;
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+    margin: var(--space-3) 0 var(--space-1);
   }
 }
 
-// PC 表示時 (縦並び)
-@media screen and (min-width: 721px) {
-  .site-nav {
-    ul {
-      display: block;
-    }
-    li {
-      margin-bottom: 10px;
-    }
+// テーマ側の 960px 以下用 2 カラム崩れルールを無効化
+@media print, screen and (max-width: 960px) {
+  div.wrapper {
+    margin: 0 auto;
+    max-width: 740px;
+    width: 100%;
+  }
+
+  header.site-header {
+    padding: 0 0 var(--space-3);
+  }
+
+  header.site-header .site-nav ul {
+    position: static;
+  }
+
+  section.page-content {
+    border: 0;
+    margin: 0;
+    padding: 0 0 var(--space-6);
   }
 }
 
-// モバイル表示時 (横並び)
-@media screen and (max-width: 720px) {
-  header h1,
-  .page-content > h1 {
-    font-size: 26px;
-    line-height: 1.3;
+// DADS 単一ブレークポイント（< 48rem = 768px）に基づくモバイル最適化
+@media screen and (max-width: 767px) {
+  body {
+    padding: 1.25rem var(--space-2) var(--space-6);
   }
 
-  .page-content > h2 {
-    font-size: 22px;
-    line-height: 1.4;
+  header.site-header {
+    align-items: center;
+    flex-direction: column;
+    gap: 0.875rem;
+    margin-bottom: var(--space-4);
+    padding-bottom: var(--space-2);
   }
 
-  .page-content > h3 {
-    font-size: 18px;
-    line-height: 1.4;
+  .site-logo {
+    width: 128px;
   }
 
   .site-nav {
-    margin-top: 15px;
-    margin-bottom: 15px;
-
     ul {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px 16px;
-    }
-    li {
-      margin: 0;
+      gap: var(--space-1) var(--space-2);
+      justify-content: center;
     }
 
     a {
@@ -169,12 +581,55 @@ body {
       box-sizing: border-box;
       display: flex;
       min-height: 44px;
-      padding: 8px 10px;
+      padding: 0.5rem 0.625rem;
     }
   }
 
-  .site-logo {
-    width: 144px;
-    margin-bottom: 12px;
+  .post-breadcrumb a {
+    align-items: center;
+    display: inline-flex;
+    min-height: 44px;
+    padding: 0 0.25rem;
+  }
+
+  header.site-header h1,
+  section.page-content > h1,
+  .post-title {
+    font-size: 1.625rem;
+    letter-spacing: 0.02em;
+    line-height: 1.4;
+  }
+
+  section.page-content > h2,
+  .post-content h2 {
+    font-size: 1.375rem;
+    letter-spacing: 0.02em;
+    line-height: 1.5;
+  }
+
+  section.page-content > h3,
+  .post-content h3 {
+    font-size: 1.125rem;
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media (forced-colors: active) {
+  section.page-content > h2::before,
+  .post-content h2::before {
+    background-color: CanvasText;
+  }
+}
+
+@media print {
+  body {
+    padding: 0.4in;
   }
 }
