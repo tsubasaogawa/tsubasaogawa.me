@@ -7,6 +7,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   {% seo %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Sans+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
   {% include head-custom.html %}
 
@@ -49,7 +52,11 @@
       <nav class="site-nav" aria-label="メインナビゲーション">
         <ul>
           <li><a href="{{ "/articles/" | relative_url }}">雑記</a></li>
-          <li><a href="https://forms.gle/nB8PQUMGmictsqG4A" target="_blank" rel="noopener noreferrer">お問い合わせ</a></li>
+          <li>
+            <a class="site-nav-external" href="https://forms.gle/nB8PQUMGmictsqG4A" target="_blank" rel="noopener noreferrer">
+              お問い合わせ<svg class="external-link-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+          </li>
         </ul>
       </nav>
     </header>
