@@ -63,7 +63,9 @@
     <section class="page-content">
       {{ content }}
     </section>
-    <footer></footer>
+    <footer class="site-footer">
+      <p class="site-footer-copyright"><small>&copy; {{ "now" | date: "%Y" }} {{ site.title | default: "Whiteout Engineering" }}</small></p>
+    </footer>
   </div>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/anchor-js/4.1.0/anchor.min.js"
     integrity="sha256-lZaRhKri35AyJSypXXs4o6OPFTbTmUoltBbDCbdzegg=" crossorigin="anonymous"></script>

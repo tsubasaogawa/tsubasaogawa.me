@@ -448,11 +448,24 @@ th {
   font-weight: 700;
 }
 
-footer {
+footer.site-footer {
+  border-top: 1px solid var(--color-gray-100);
   bottom: auto;
+  color: var(--color-gray-536);
   float: none;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  padding-top: var(--space-3);
   position: static;
   width: auto;
+}
+
+.site-footer-copyright {
+  margin: 0;
+
+  small {
+    font-size: inherit;
+  }
 }
 
 .article-list {

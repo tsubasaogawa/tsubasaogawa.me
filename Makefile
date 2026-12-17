@@ -21,4 +21,4 @@ site-build:
 	$(COMPOSE) run --rm jekyll bundle exec jekyll build
 
 up:
-	$(COMPOSE) up jekyll-serve
+	$(COMPOSE) up jekyll-serve -d
