@@ -16,7 +16,7 @@ description: >-
 - 札幌商工会議所 会員
 - 適格請求書発行事業者
 - [理念・指針・メッセージ](/PHILOSOPHY/)
-- [お仕事のご相談](https://forms.gle/nB8PQUMGmictsqG4A)
+- [お仕事のご相談](https://forms.gle/nB8PQUMGmictsqG4A) / [Email](/assets/qr_email.png)
 
 ### プロダクト
 
@@ -37,37 +37,58 @@ description: >-
 
 一部上場企業における会員数 1,000 万人規模のシステム運用やクラウド移行、ベンチャー企業におけるドメイン移行・コンテナ化など、インフラ周りの業務に数多く従事。
 
-### 得意分野
+<div class="home-card-grid" markdown="1">
+<section class="home-card" markdown="1">
+
+<h3 id="得意分野">得意分野</h3>
 
 - Web サービスのインフラ構築・運用、セキュリティ対策
 - コンテナ・IaC (Infrastructure as Code) を用いたアーキテクチャの設計・構築
 
 「作って終わりではなく、未来に負債を残さない」システムづくりに定評。
 
-### 主なご支援内容
+</section>
+<section class="home-card" markdown="1">
+
+<h3 id="主なご支援内容">主なご支援内容</h3>
 
 - AWS を中心としたクラウドインフラの設計・構築・運用
 - クラウド移行、コンテナ化、IaC の導入支援
 - SRE・運用改善、技術選定やアーキテクチャに関する相談
 
-### 興味
+</section>
+</div>
+
+<div class="home-card-grid" markdown="1">
+<section class="home-card" markdown="1">
+
+<h3 id="経歴・技術発信">経歴・技術発信</h3>
+
+- 北海道大学 大学院情報科学研究科 修士課程修了 (情報工学)
+  - 研究分野: 音声言語処理、自然言語処理
+- [職務経歴](https://github.com/tsubasaogawa/resume)
+- [GitHub](https://github.com/tsubasaogawa) / [Qiita](https://qiita.com/tsubasaogawa) / [前職のテックブログ記事](https://techblog.openwork.co.jp/archive/author/t_ogawa)
+
+</section>
+<section class="home-card" markdown="1">
+
+<h3 id="過去の制作・受賞歴">過去の制作・受賞歴</h3>
+
+- [フリーソフト活動 (過去)](https://www.vector.co.jp/vpack/browse/person/an026882.html)
+  - 2002/11 新着ソフトレビュー ([送ろう](https://www.vector.co.jp/magazine/softnews/021116/n0211163.html))
+- 受賞歴
+  - [HSP プログラムコンテスト 2004 秀和システム賞](https://www.onionsoft.net/hsp/contest2004/place.html) (Hyper Speed Player)
+  - [HSP プログラムコンテスト 2005 秀和システム賞](http://www.onionsoft.net/hsp/contest2005/place.html) (Drop'n FTP)
+
+</section>
+</div>
+
+---
+
+## 興味
 
 - AI で運用しやすいクラウドインフラの構築
 	- 人口減少社会をふまえ、最小の人員でシステムを効率よく運用できる仕組みを模索
 	- AI にも人間にもフレンドリーなコードは 5 年後、10 年後の資産となる
 - IT を通じた北海道への貢献
 	- 自身の強みで大好きな地を支えていく。そして技術を未来につなぐ
-
-### 関連情報
-
-- 北海道大学 大学院情報科学研究科 修士課程修了 (情報工学)
-	- 研究分野: 音声言語処理、自然言語処理
-- [職務経歴](https://github.com/tsubasaogawa/resume)
-- [GitHub](https://github.com/tsubasaogawa) / [Qiita](https://qiita.com/tsubasaogawa) / [前職のテックブログ記事](https://techblog.openwork.co.jp/archive/author/t_ogawa)
-- [フリーソフト活動 (過去)](https://www.vector.co.jp/vpack/browse/person/an026882.html)
-    - 2002/11 新着ソフトレビュー ([送ろう](https://www.vector.co.jp/magazine/softnews/021116/n0211163.html))
-- 受賞歴
-	- [HSP プログラムコンテスト 2004 秀和システム賞](https://www.onionsoft.net/hsp/contest2004/place.html) (Hyper Speed Player)
-	- [HSP プログラムコンテスト 2005 秀和システム賞](http://www.onionsoft.net/hsp/contest2005/place.html) (Drop'n FTP)
-- [雑記]({% link articles/index.md %})
-- [Email](/assets/qr_email.png)
