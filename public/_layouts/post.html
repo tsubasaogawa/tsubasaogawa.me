@@ -2,16 +2,115 @@
 layout: default
 ---
 
-<nav class="post-breadcrumb" aria-label="パンくずリスト">
-  <ol>
-    <li><a href="{% link articles/index.md %}">雑記</a></li>
-    <li aria-current="page">{{ page.title | escape }}</li>
-  </ol>
-</nav>
+{% assign has_toc = false %}
+{% if content contains '<h2' or content contains '<h3' %}
+  {% assign has_toc = true %}
+{% endif %}
 
-<time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y年%-m月%-d日" }}</time>
-<h1 class="post-title">{{ page.title | escape }}</h1>
+<div class="post-header">
+  <nav class="post-breadcrumb" aria-label="パンくずリスト">
+    <ol>
+      <li><a href="{% link articles/index.md %}">雑記</a></li>
+      <li aria-current="page">{{ page.title | escape }}</li>
+    </ol>
+  </nav>
 
-<article class="post-content">
-  {{ content }}
-</article>
+  <time class="post-date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y年%-m月%-d日" }}</time>
+  <h1 class="post-title">{{ page.title | escape }}</h1>
+</div>
+
+<div class="post-layout{% unless has_toc %} post-layout--no-toc{% endunless %}">
+  {% if has_toc %}
+  <aside class="post-toc" aria-label="目次" hidden>
+    <p class="post-toc-title" id="post-toc-heading">目次</p>
+    <nav aria-labelledby="post-toc-heading">
+      <ol class="post-toc-list"></ol>
+    </nav>
+  </aside>
+  {% endif %}
+
+  <article class="post-content">
+    {{ content }}
+  </article>
+</div>
+
+{% if has_toc %}
+<script>
+  (function () {
+    var layout = document.querySelector(".post-layout");
+    var toc = document.querySelector(".post-toc");
+    var list = document.querySelector(".post-toc-list");
+    var content = document.querySelector(".post-content");
+    if (!layout || !toc || !list || !content) return;
+
+    var headings = content.querySelectorAll("h2, h3");
+    if (!headings.length) {
+      layout.classList.add("post-layout--no-toc");
+      return;
+    }
+
+    var links = [];
+    var linkById = {};
+
+    for (var i = 0; i < headings.length; i++) {
+      var heading = headings[i];
+      if (!heading.id) {
+        heading.id = "section-" + (i + 1);
+      }
+
+      var label = heading.textContent.replace(/#\s*$/, "").trim();
+      if (!label) continue;
+
+      var li = document.createElement("li");
+      li.className = "post-toc-item post-toc-item--" + heading.tagName.toLowerCase();
+
+      var a = document.createElement("a");
+      a.href = "#" + heading.id;
+      a.textContent = label;
+
+      li.appendChild(a);
+      list.appendChild(li);
+      links.push(a);
+      linkById[heading.id] = a;
+    }
+
+    if (!links.length) {
+      layout.classList.add("post-layout--no-toc");
+      return;
+    }
+
+    toc.hidden = false;
+
+    if (!("IntersectionObserver" in window)) return;
+
+    var setActive = function (id) {
+      for (var j = 0; j < links.length; j++) {
+        links[j].classList.remove("is-active");
+        links[j].removeAttribute("aria-current");
+      }
+      if (id && linkById[id]) {
+        linkById[id].classList.add("is-active");
+        linkById[id].setAttribute("aria-current", "location");
+      }
+    };
+
+    setActive(headings[0].id);
+
+    var observer = new IntersectionObserver(
+      function (entries) {
+        for (var k = 0; k < entries.length; k++) {
+          if (entries[k].isIntersecting) {
+            setActive(entries[k].target.id);
+            break;
+          }
+        }
+      },
+      { rootMargin: "0px 0px -70% 0px", threshold: 0 }
+    );
+
+    for (var m = 0; m < headings.length; m++) {
+      observer.observe(headings[m]);
+    }
+  })();
+</script>
+{% endif %}

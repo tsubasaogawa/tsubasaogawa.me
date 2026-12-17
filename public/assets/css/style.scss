@@ -39,6 +39,7 @@
   // Corner Shapes
   --radius-xs: 4px;
   --radius-sm: 8px;
+  --radius-md: 12px;
 }
 
 html {
@@ -134,10 +135,10 @@ a:focus-visible {
 }
 
 // jekyll-theme-minimal の 2 カラム固定幅 (860px / 270px + 500px) を上書きし、
-// 1 カラム中央配置・本文最大幅 740px にする
+// 外枠最大幅 1024px・本文最大幅 740px で構造的に幅を活用する
 div.wrapper {
   margin: 0 auto;
-  max-width: 740px;
+  max-width: 1024px;
   width: 100%;
 }
 
@@ -244,6 +245,27 @@ section.page-content {
     vertical-align: bottom;
   }
 
+  a > img {
+    border: 1px solid var(--color-gray-100);
+    border-radius: var(--radius-sm);
+  }
+
+  // 本文の行長は 740px（約 42〜45 文字/行）に抑える
+  > h1,
+  > h2,
+  > h3,
+  > h4,
+  > p,
+  > ul,
+  > ol,
+  > dl,
+  > blockquote,
+  > pre,
+  > table,
+  > hr {
+    max-width: 740px;
+  }
+
   > h1 {
     font-size: 2rem;
     letter-spacing: 0.01em;
@@ -302,6 +324,44 @@ section.page-content {
   li > ol {
     margin-bottom: 0.4em;
     margin-top: 0.4em;
+  }
+}
+
+// トップページの 2 カラムカードセクション（1024px 全幅を活用）
+.home-card-grid {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: var(--space-3) 0 var(--space-4);
+}
+
+.home-card {
+  background-color: #ffffff;
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-md);
+  border-top: 3px solid var(--color-blue-900);
+  padding: var(--space-3);
+
+  h3 {
+    color: var(--color-gray-900);
+    font-size: 1.25rem;
+    letter-spacing: 0.02em;
+    line-height: 1.45;
+    margin: 0 0 var(--space-2);
+  }
+
+  p,
+  ul,
+  ol {
+    margin-bottom: var(--space-2);
+  }
+
+  li {
+    margin-bottom: 0.4em;
+  }
+
+  > :last-child {
+    margin-bottom: 0;
   }
 }
 
@@ -443,6 +503,10 @@ footer {
   }
 }
 
+.post-header {
+  max-width: 740px;
+}
+
 .post-breadcrumb {
   color: var(--color-gray-536);
   font-size: 0.875rem;
@@ -480,11 +544,97 @@ footer {
   margin: 0 0 var(--space-4);
 }
 
+.post-layout {
+  align-items: start;
+  display: grid;
+  gap: var(--space-4) var(--space-6);
+  grid-template-columns: minmax(0, 740px) minmax(200px, 1fr);
+}
+
+.post-layout--no-toc {
+  display: block;
+  max-width: 740px;
+}
+
+.post-toc {
+  background-color: var(--color-gray-50);
+  border: 1px solid var(--color-gray-100);
+  border-radius: var(--radius-sm);
+  grid-column: 2;
+  grid-row: 1;
+  max-height: calc(100vh - 4rem);
+  overflow-y: auto;
+  padding: var(--space-2) 1.25rem;
+  position: sticky;
+  top: var(--space-4);
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.post-toc-title {
+  color: var(--color-gray-900);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  margin: 0 0 0.75rem;
+}
+
+.post-toc-list {
+  border-left: 2px solid var(--color-gray-200);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.post-toc-item {
+  margin: 0;
+
+  a {
+    border-left: 2px solid transparent;
+    color: var(--color-gray-700);
+    display: block;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin-left: -2px;
+    padding: 0.35rem 0 0.35rem 0.875rem;
+    text-decoration: none;
+
+    &:visited {
+      color: var(--color-gray-700);
+    }
+
+    &.is-active {
+      border-left-color: var(--color-blue-900);
+      color: var(--color-blue-1000);
+      font-weight: 700;
+    }
+  }
+}
+
+.post-toc-item--h3 a {
+  padding-left: 1.5rem;
+}
+
+@media (hover: hover) {
+  .post-toc-item a:hover {
+    color: var(--color-blue-900);
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+  }
+}
+
 .post-content {
   color: var(--color-gray-800);
   font-size: 1.0625rem; // 17px (DADS Standard 本文ベース相当)
+  grid-column: 1;
+  grid-row: 1;
   letter-spacing: 0.02em;
   line-height: 1.8;
+  min-width: 0;
 
   p,
   ul,
@@ -529,11 +679,11 @@ footer {
   }
 }
 
-// テーマ側の 960px 以下用 2 カラム崩れルールを無効化
+// テーマ側の 960px 以下用 2 カラム崩れルールを無効化 + 記事 ToC を 1 カラム上部に配置
 @media print, screen and (max-width: 960px) {
   div.wrapper {
     margin: 0 auto;
-    max-width: 740px;
+    max-width: 1024px;
     width: 100%;
   }
 
@@ -549,6 +699,25 @@ footer {
     border: 0;
     margin: 0;
     padding: 0 0 var(--space-6);
+  }
+
+  .post-layout {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+
+  .post-toc {
+    box-sizing: border-box;
+    max-height: none;
+    max-width: 740px;
+    position: static;
+    width: 100%;
+  }
+
+  .post-content {
+    max-width: 740px;
+    width: 100%;
   }
 }
 
@@ -592,6 +761,21 @@ footer {
     padding: 0 0.25rem;
   }
 
+  .home-card-grid {
+    gap: var(--space-2);
+    grid-template-columns: 1fr;
+  }
+
+  .home-card {
+    padding: var(--space-2);
+  }
+
+  .post-toc-item a {
+    align-items: center;
+    display: flex;
+    min-height: 44px;
+  }
+
   header.site-header h1,
   section.page-content > h1,
   .post-title {
@@ -625,6 +809,14 @@ footer {
   section.page-content > h2::before,
   .post-content h2::before {
     background-color: CanvasText;
+  }
+
+  .home-card {
+    border-top-color: CanvasText;
+  }
+
+  .post-toc-item a.is-active {
+    border-left-color: Highlight;
   }
 }
 
