@@ -8,6 +8,25 @@ description: >-
 
 ---
 
+## お知らせ
+
+{% assign latest_news = site.news | sort: "date" | reverse %}
+{% if latest_news.size > 0 %}
+<ul class="home-news-list">
+  {% for item in latest_news limit: 3 %}
+    <li class="home-news-item">
+      <time class="home-news-date" datetime="{{ item.date | date_to_xmlschema }}">{{ item.date | date: "%Y年%-m月%-d日" }}</time>
+      <a class="home-news-link" href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+    </li>
+  {% endfor %}
+</ul>
+<p class="home-news-more"><a href="{{ "/news/" | relative_url }}">お知らせ一覧を見る</a></p>
+{% else %}
+<p>現在お知らせはありません。</p>
+{% endif %}
+
+---
+
 ## 事業
 
 上場企業を支えてきた技術力と、個人事業主ならではのきめ細やかなサービスで、北海道の課題解決を推進。

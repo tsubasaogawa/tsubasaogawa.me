@@ -10,7 +10,11 @@ layout: default
 <div class="post-header">
   <nav class="post-breadcrumb" aria-label="パンくずリスト">
     <ol>
+      {% if page.collection == "news" %}
+      <li><a href="{% link news/index.md %}">お知らせ</a></li>
+      {% else %}
       <li><a href="{% link articles/index.md %}">雑記</a></li>
+      {% endif %}
       <li aria-current="page">{{ page.title | escape }}</li>
     </ol>
   </nav>
