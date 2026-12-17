@@ -35,18 +35,18 @@
       style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
   <div class="wrapper">
-    <header>
+    <header class="site-header">
       {% if site.title and site.title != page.title %}
       <h1 style="display:none"><a href="{{ "/" | absolute_url }}" >{{ site.title }}</a></h1>
       {% endif %}
 
       {% if site.logo %}
-      <a href="{{ "/" | absolute_url }}">
+      <a class="site-brand" href="{{ "/" | absolute_url }}">
         <img class="site-logo" src="{{ site.logo | relative_url }}" alt="{{ site.title | escape }}" />
       </a>
       {% endif %}
 
-      <nav class="site-nav">
+      <nav class="site-nav" aria-label="メインナビゲーション">
         <ul>
           <li><a href="{{ "/articles/" | relative_url }}">雑記</a></li>
           <li><a href="https://forms.gle/nB8PQUMGmictsqG4A" target="_blank" rel="noopener noreferrer">お問い合わせ</a></li>
