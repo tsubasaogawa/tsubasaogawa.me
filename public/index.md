@@ -81,13 +81,12 @@ description: >-
 </section>
 <section class="home-card" markdown="1">
 
-<h3 id="過去の制作・受賞歴">過去の制作・受賞歴</h3>
+<h3 id="過去の制作・受賞歴">制作・受賞歴</h3>
 
-- [フリーソフト活動 (過去)](https://www.vector.co.jp/vpack/browse/person/an026882.html)
-  - 2002/11 新着ソフトレビュー ([送ろう](https://www.vector.co.jp/magazine/softnews/021116/n0211163.html))
-- 受賞歴
-  - [HSP プログラムコンテスト 2004 秀和システム賞](https://www.onionsoft.net/hsp/contest2004/place.html) (Hyper Speed Player)
-  - [HSP プログラムコンテスト 2005 秀和システム賞](http://www.onionsoft.net/hsp/contest2005/place.html) (Drop'n FTP)
+- [フリーソフト (Vector)](https://www.vector.co.jp/vpack/browse/person/an026882.html)
+  - [送ろう](https://www.vector.co.jp/magazine/softnews/021116/n0211163.html) — 新着ソフトレビュー (2002 年 11 月)
+- [HSP プログラムコンテスト 2004 秀和システム賞](https://www.onionsoft.net/hsp/contest2004/place.html) (Hyper Speed Player)
+- [HSP プログラムコンテスト 2005 秀和システム賞](http://www.onionsoft.net/hsp/contest2005/place.html) (Drop'n FTP)
 
 </section>
 </div>
