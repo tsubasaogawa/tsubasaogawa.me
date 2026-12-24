@@ -332,6 +332,18 @@ section.page-content {
   }
 }
 
+.sr-only {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
 // トップページの 2 カラムカードセクション（1024px 全幅を活用）
 .home-card-grid {
   display: grid;
@@ -344,8 +356,10 @@ section.page-content {
   background-color: #ffffff;
   border: 1px solid var(--color-gray-420);
   border-radius: var(--radius-md);
+  float: none;
   overflow-wrap: anywhere;
   padding: var(--space-3);
+  width: auto;
 
   h3 {
     color: var(--color-gray-900);

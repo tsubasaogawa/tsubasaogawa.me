@@ -5,6 +5,7 @@ description: >-
 ---
 
 # Whiteout Engineering
+{: .sr-only }
 
 {% assign latest_news = site.news | sort: "date" | reverse %}
 {% if latest_news.size > 0 %}
@@ -46,27 +47,18 @@ description: >-
 
 一部上場企業における会員数 1,000 万人規模のシステム運用やクラウド移行、ベンチャー企業におけるドメイン移行・コンテナ化など、インフラ周りの業務に数多く従事。
 
-<div class="home-card-grid" markdown="1">
 <section class="home-card" markdown="1">
 
-<h3 id="得意分野">得意分野</h3>
+<h3 id="主なご支援内容">得意分野・ご支援内容</h3>
 
-- Web サービスのインフラ構築・運用、セキュリティ対策
-- コンテナ・IaC (Infrastructure as Code) を用いたアーキテクチャの設計・構築
-
-「作って終わりではなく、未来に負債を残さない」システムづくりに定評。
-
-</section>
-<section class="home-card" markdown="1">
-
-<h3 id="主なご支援内容">主なご支援内容</h3>
-
-- AWS を中心としたクラウドインフラの設計・構築・運用
-- クラウド移行、コンテナ化、IaC の導入支援
+- AWS を中心とした Web サービスのインフラ設計・構築・運用
+- クラウド移行、コンテナ化、IaC (Infrastructure as Code) を用いたアーキテクチャの設計・導入支援
 - SRE・運用改善、技術選定やアーキテクチャに関する相談
+- セキュリティ対策、BCP の推進
+
+「作って終わりではなく、未来に負債を残さない」システムづくりに定評があります。
 
 </section>
-</div>
 
 <div class="home-card-grid" markdown="1">
 <section class="home-card" markdown="1">
@@ -81,23 +73,22 @@ description: >-
 </section>
 <section class="home-card" markdown="1">
 
-<h3 id="過去の制作・受賞歴">過去の制作・受賞歴</h3>
+<h3 id="過去の制作・受賞歴">制作・受賞歴</h3>
 
-- [フリーソフト活動 (過去)](https://www.vector.co.jp/vpack/browse/person/an026882.html)
-  - 2002/11 新着ソフトレビュー ([送ろう](https://www.vector.co.jp/magazine/softnews/021116/n0211163.html))
-- 受賞歴
-  - [HSP プログラムコンテスト 2004 秀和システム賞](https://www.onionsoft.net/hsp/contest2004/place.html) (Hyper Speed Player)
-  - [HSP プログラムコンテスト 2005 秀和システム賞](http://www.onionsoft.net/hsp/contest2005/place.html) (Drop'n FTP)
+- [フリーソフト (Vector)](https://www.vector.co.jp/vpack/browse/person/an026882.html)
+  - [送ろう](https://www.vector.co.jp/magazine/softnews/021116/n0211163.html) — 新着ソフトレビュー (2002 年 11 月)
+- [HSP プログラムコンテスト 2004 秀和システム賞](https://www.onionsoft.net/hsp/contest2004/place.html) (Hyper Speed Player)
+- [HSP プログラムコンテスト 2005 秀和システム賞](http://www.onionsoft.net/hsp/contest2005/place.html) (Drop'n FTP)
 
 </section>
 </div>
 
 ---
 
-## 興味
+## 関心テーマ
 
-- AI で運用しやすいクラウドインフラの構築
-	- 人口減少社会をふまえ、最小の人員でシステムを効率よく運用できる仕組みを模索
-	- AI にも人間にもフレンドリーなコードは 5 年後、10 年後の資産となる
+- AI を活用した運用しやすいクラウドインフラ
+  - 人口減少社会を見据え、限られた人員で継続的に運用できる仕組みづくり
+  - AI にも人間にも読みやすく扱いやすいコードを、長期的な資産として残す
 - IT を通じた北海道への貢献
-	- 自身の強みで大好きな地を支えていく。そして技術を未来につなぐ
+  - これまでの経験と技術で地域の課題に向き合い、次の世代へつなぐ
